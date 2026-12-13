@@ -34,7 +34,8 @@ Bu rehber, **Kişisel Kütüphanem** uygulamasını ücretsiz planlar kullanarak
 Bilgisayarınız kapalıyken bile telefonunuzdan ve başka cihazlardan erişmek için:
 
 1. Projeyi kendi GitHub deponuza yükleyin (`.env.local` dosyası `.gitignore` içinde olduğu için gizli kalır ve GitHub'a gönderilmez).
-2. [Cloudflare Dashboard](https://dash.cloudflare.com) üzerinden ücretsiz hesap açıp **Workers & Pages → Create → Pages → Connect to Git** yolunu izleyin.
+2. [Cloudflare Dashboard](https://dash.cloudflare.com) üzerinden ücretsiz hesap açıp sol menüden **Compute (Workers) → Workers & Pages** (veya **Workers & Pages**) bölümüne girin ve **Create** (veya **Create application**) butonuna tıklayın.
+   - Açılan ekranda varsayılan olarak **Workers** sekmesi gelebilir. Üstteki **Pages** sekmesine tıklayın (veya sayfanın altındaki **"Looking to deploy Pages? Get started"** bağlantısını seçin), ardından **Import an existing Git repository / Connect to Git** diyerek `kisisel-kutuphanem` deponuzu seçin.
 3. Kurulum ayarlarını şu şekilde girin:
    - **Framework preset:** `Vite`
    - **Build command:** `npm run build`
